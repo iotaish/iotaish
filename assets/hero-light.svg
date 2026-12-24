@@ -1,113 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="ishp@ctrin — Spade Architecture and Systems Craft">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-label="ishp@ctrin — CS Student and Software Craft">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#fdfcf9" />
       <stop offset="55%" stop-color="#f8f5ee" />
       <stop offset="100%" stop-color="#f2ede3" />
     </linearGradient>
-    <radialGradient id="spadeGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#c49032" stop-opacity="0.16" />
-      <stop offset="60%" stop-color="#255bb5" stop-opacity="0.05" />
+    <radialGradient id="consoleGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#255bb5" stop-opacity="0.1" />
+      <stop offset="55%" stop-color="#c49032" stop-opacity="0.08" />
       <stop offset="100%" stop-color="#f2ede3" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="spadeFill" x1="0" y1="0" x2="0.8" y2="1">
-      <stop offset="0%" stop-color="#293240" />
-      <stop offset="60%" stop-color="#1a212c" />
-      <stop offset="100%" stop-color="#11161e" />
-    </linearGradient>
-    <linearGradient id="goldStroke" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#d29f42" />
-      <stop offset="50%" stop-color="#a87620" />
-      <stop offset="100%" stop-color="#855a14" />
-    </linearGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ddd5c5" stroke-width="0.7" opacity="0.6" />
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ddd5c5" stroke-width="0.65" opacity="0.55" />
     </pattern>
   </defs>
 
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Hiragino Sans', 'Noto Sans JP', sans-serif; }
     .mono { font-family: 'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace; }
-    .serif { font-family: Georgia, 'Times New Roman', 'Hiragino Mincho ProN', serif; }
-    .orbit { stroke-dasharray: 4 7; animation: dashMove 26s linear infinite; }
     .pulse { animation: pulseDot 3.2s ease-in-out infinite; }
-    .aura { animation: breathe 5.5s ease-in-out infinite; }
-    @keyframes dashMove { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -110; } }
+    .cursor { animation: blink 1.15s steps(1, end) infinite; }
     @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
-    @keyframes breathe { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.6; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) {
-      .orbit, .pulse, .aura { animation: none; }
+      .pulse, .cursor { animation: none; }
     }
   </style>
 
-  <!-- Card base and blueprint grid -->
-  <rect x="1" y="1" width="958" height="278" rx="16" fill="url(#bg)" stroke="#d5cdbe" stroke-width="1.2" />
-  <rect x="12" y="12" width="936" height="256" rx="11" fill="url(#grid)" stroke="#e2dbcd" stroke-width="1" />
+  <!-- Card frame & blueprint grid -->
+  <rect x="1" y="1" width="958" height="258" rx="16" fill="url(#bg)" stroke="#d5cdbe" stroke-width="1.2" />
+  <rect x="12" y="12" width="936" height="236" rx="11" fill="url(#grid)" stroke="#e2dbcd" stroke-width="1" />
 
-  <!-- Ambient glow behind Spade emblem -->
-  <circle cx="785" cy="140" r="120" fill="url(#spadeGlow)" class="aura" />
+  <!-- Soft ambient glow behind workbench console -->
+  <circle cx="756" cy="130" r="145" fill="url(#consoleGlow)" />
 
-  <!-- Playing card corner index (top-left) -->
-  <g transform="translate(30, 34)" fill="#9f6f1f" opacity="0.9">
-    <text x="0" y="0" text-anchor="middle" class="serif" font-size="14" font-weight="700">A</text>
-    <path d="M 0,4 C 1,7 5,9.5 5,12.5 C 5,14.5 3.3,15.4 1.6,14.9 C 0.9,14.7 0.4,14.2 0.3,13.7 C 0.4,15 1,16.1 2.1,16.7 L -2.1,16.7 C -1,16.1 -0.4,15 -0.3,13.7 C -0.4,14.2 -0.9,14.7 -1.6,14.9 C -3.3,15.4 -5,14.5 -5,12.5 C -5,9.5 -1,7 0,4 Z" />
+  <!-- Subtle maker's hallmark (quiet spade touch at top-right) -->
+  <g transform="translate(928, 28) scale(0.85)" fill="#9f6f1f" opacity="0.65">
+    <path d="M 0,-6 C 1.2,-2.5 6,0.5 6,4 C 6,6.4 4,7.6 2,7 C 1.1,6.7 0.5,6.1 0.4,5.4 C 0.5,7 1.3,8.3 2.6,9 L -2.6,9 C -1.3,8.3 -0.5,7 -0.4,5.4 C -0.5,6.1 -1.1,6.7 -2,7 C -4,7.6 -6,6.4 -6,4 C -6,0.5 -1.2,-2.5 0,-6 Z" />
   </g>
 
-  <!-- Playing card corner index (bottom-right, rotated 180 deg) -->
-  <g transform="translate(930, 246) rotate(180)" fill="#9f6f1f" opacity="0.9">
-    <text x="0" y="0" text-anchor="middle" class="serif" font-size="14" font-weight="700">A</text>
-    <path d="M 0,4 C 1,7 5,9.5 5,12.5 C 5,14.5 3.3,15.4 1.6,14.9 C 0.9,14.7 0.4,14.2 0.3,13.7 C 0.4,15 1,16.1 2.1,16.7 L -2.1,16.7 C -1,16.1 -0.4,15 -0.3,13.7 C -0.4,14.2 -0.9,14.7 -1.6,14.9 C -3.3,15.4 -5,14.5 -5,12.5 C -5,9.5 -1,7 0,4 Z" />
-  </g>
+  <!-- Left personal intro block -->
+  <g transform="translate(52, 0)">
+    <circle cx="5" cy="54" r="3.8" fill="#1d7a64" class="pulse" />
+    <text x="17" y="58" class="mono" font-size="11" letter-spacing="1.6" fill="#9f6f1f">CHIBA INST. OF TECHNOLOGY · COMPUTER SCIENCE</text>
 
-  <!-- Left typography block -->
-  <g transform="translate(64, 0)">
-    <circle cx="5" cy="64" r="3.8" fill="#1d7a64" class="pulse" />
-    <text x="17" y="68" class="mono" font-size="11.5" letter-spacing="1.8" fill="#9f6f1f">CHIBA INST. OF TECHNOLOGY · COMPUTER SCIENCE</text>
+    <text x="0" y="114" class="sans" font-size="48" font-weight="700" letter-spacing="-0.8" fill="#161b22">ishp<tspan fill="#9f6f1f">@</tspan>ctrin</text>
 
-    <text x="0" y="126" class="sans" font-size="48" font-weight="700" letter-spacing="-0.8" fill="#161b22">ishp<tspan fill="#9f6f1f">@</tspan>ctrin</text>
+    <text x="0" y="148" class="sans" font-size="14.5" font-weight="500" fill="#323d4d">気になったら仕組みから作る。手元で気持ちよく動く道具と数理。</text>
+    <text x="0" y="173" class="mono" font-size="11.5" fill="#647285">Transpilers · Renderers · Math Protocols · Local-First Apps</text>
 
-    <text x="0" y="160" class="sans" font-size="16" font-weight="500" fill="#323d4d">無駄な型変換を削ぎ落とし、構造の美しさで解く。</text>
-    <text x="0" y="185" class="mono" font-size="11.8" fill="#647285">Canonical IRs · Closed-Form Math · Declarative Craft</text>
+    <!-- Domain trait pills -->
+    <g transform="translate(0, 196)">
+      <rect x="0" y="0" width="116" height="27" rx="13.5" fill="#ffffff" stroke="#d5cdbe" stroke-width="1" />
+      <text x="58" y="17.5" text-anchor="middle" class="mono" font-size="10.8" fill="#255bb5">⇄ Data &amp; IR</text>
 
-    <!-- Bottom trait pills -->
-    <g transform="translate(0, 208)">
-      <rect x="0" y="0" width="152" height="28" rx="14" fill="#ffffff" stroke="#d5cdbe" stroke-width="1" />
-      <text x="76" y="18" text-anchor="middle" class="mono" font-size="11" fill="#8f6116">♠ Spade Architecture</text>
+      <rect x="126" y="0" width="116" height="27" rx="13.5" fill="#ffffff" stroke="#d5cdbe" stroke-width="1" />
+      <text x="184" y="17.5" text-anchor="middle" class="mono" font-size="10.8" fill="#8f6116">◫ Renderers</text>
 
-      <rect x="162" y="0" width="140" height="28" rx="14" fill="#ffffff" stroke="#d5cdbe" stroke-width="1" />
-      <text x="232" y="18" text-anchor="middle" class="mono" font-size="11" fill="#255bb5">⇄ Bidirectional IR</text>
+      <rect x="252" y="0" width="132" height="27" rx="13.5" fill="#ffffff" stroke="#d5cdbe" stroke-width="1" />
+      <text x="318" y="17.5" text-anchor="middle" class="mono" font-size="10.8" fill="#1d7a64">⌨ Biomechanics</text>
 
-      <rect x="312" y="0" width="128" height="28" rx="14" fill="#ffffff" stroke="#d5cdbe" stroke-width="1" />
-      <text x="376" y="18" text-anchor="middle" class="mono" font-size="11" fill="#323d4d">∑ Closed-Form</text>
-
-      <rect x="450" y="0" width="118" height="28" rx="14" fill="#ffffff" stroke="#d5cdbe" stroke-width="1" />
-      <text x="509" y="18" text-anchor="middle" class="mono" font-size="11" fill="#1d7a64">◆ Local-First</text>
+      <rect x="394" y="0" width="132" height="27" rx="13.5" fill="#ffffff" stroke="#d5cdbe" stroke-width="1" />
+      <text x="460" y="17.5" text-anchor="middle" class="mono" font-size="10.8" fill="#323d4d">∑ Math &amp; CLIs</text>
     </g>
   </g>
 
-  <!-- Right sculpted Spade Emblem -->
-  <g transform="translate(785, 140)">
-    <!-- Precision instrument rings -->
-    <circle cx="0" cy="0" r="88" fill="none" stroke="#d1c8b8" stroke-width="1" />
-    <circle cx="0" cy="0" r="76" fill="none" stroke="#9f6f1f" stroke-width="1.1" opacity="0.55" class="orbit" />
+  <!-- Right layered maker's workbench console -->
+  <g transform="translate(598, 42)">
+    <!-- Back depth layer -->
+    <rect x="12" y="-8" width="304" height="176" rx="12" fill="#f5f1e7" stroke="#cfc6b4" stroke-width="1" stroke-dasharray="4 4" opacity="0.95" />
 
-    <!-- Compass ticks -->
-    <line x1="0" y1="-94" x2="0" y2="-84" stroke="#9f6f1f" stroke-width="1.2" opacity="0.85" />
-    <line x1="0" y1="84" x2="0" y2="94" stroke="#9f6f1f" stroke-width="1.2" opacity="0.85" />
-    <line x1="-94" y1="0" x2="-84" y2="0" stroke="#255bb5" stroke-width="1.2" opacity="0.7" />
-    <line x1="84" y1="0" x2="94" y2="0" stroke="#255bb5" stroke-width="1.2" opacity="0.7" />
+    <!-- Foreground console card -->
+    <rect x="0" y="4" width="304" height="176" rx="12" fill="#ffffff" stroke="#d4ccbc" stroke-width="1.1" />
 
-    <!-- Subtle layer labels at north/south -->
-    <text x="0" y="-101" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.6" fill="#6b7788">TIP · SSOT</text>
-    <text x="0" y="109" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.6" fill="#6b7788">BASE · GROUND</text>
+    <!-- Window chrome -->
+    <circle cx="18" cy="18" r="4" fill="#d9534f" opacity="0.85" />
+    <circle cx="31" cy="18" r="4" fill="#d49b2a" opacity="0.85" />
+    <circle cx="44" cy="18" r="4" fill="#2b9378" opacity="0.85" />
+    <text x="288" y="21.5" text-anchor="end" class="mono" font-size="10" fill="#7a8699">ishp@ctrin — ~/craft</text>
+    <line x1="0" y1="32" x2="304" y2="32" stroke="#e8e2d5" stroke-width="1" />
 
-    <!-- Sculpted Spade silhouette (engraved ink + gold inlay) -->
-    <g transform="scale(0.86)">
-      <path d="M 0,-60 C 6,-36 48,-12 48,16 C 48,36 32,46 16,42 C 9,40 4,35 3,30 C 4,44 10,54 20,60 L -20,60 C -10,54 -4,44 -3,30 C -4,35 -9,40 -16,42 C -32,46 -48,36 -48,16 C -48,-12 -6,-36 0,-60 Z" fill="url(#spadeFill)" stroke="url(#goldStroke)" stroke-width="2" stroke-linejoin="round" />
-      <!-- Inner filigree contour -->
-      <path d="M 0,-42 C 4,-25 32,-8 32,12 C 32,25 21,31 10,28 C 4,26 1,21 0,17 C -1,21 -4,26 -10,28 C -21,31 -32,25 -32,12 C -32,-8 -4,-25 0,-42 Z" fill="none" stroke="#e2b96f" stroke-width="0.95" opacity="0.6" />
-      <!-- Center diamond glint -->
-      <polygon points="0,-6 6,2 0,10 -6,2" fill="#e2b96f" opacity="0.95" />
-    </g>
+    <!-- Terminal lines -->
+    <text x="18" y="56" class="mono" font-size="11" fill="#9f6f1f">$ <tspan fill="#161b22">whoami</tspan></text>
+    <text x="18" y="75" class="mono" font-size="11" fill="#2d3748">ishp@ctrin <tspan fill="#7a8699">// CS maker &amp; tinkerer</tspan></text>
+
+    <text x="18" y="101" class="mono" font-size="11" fill="#9f6f1f">$ <tspan fill="#161b22">ls ./craft</tspan></text>
+    <text x="18" y="120" class="mono" font-size="11"><tspan fill="#255bb5">rosettabular/</tspan><tspan x="124" fill="#1d7a64">typing-summary/</tspan></text>
+    <text x="18" y="139" class="mono" font-size="11"><tspan fill="#9f6f1f">key2pdf/</tspan><tspan x="124" fill="#323d4d">dynaflux/</tspan></text>
+
+    <text x="18" y="164" class="mono" font-size="11" fill="#9f6f1f">$ <tspan fill="#5c6a7e">echo "fast, clean &amp; local"</tspan></text>
+    <rect x="210" y="154" width="6.5" height="12.5" rx="1" fill="#1d7a64" class="cursor" />
   </g>
 </svg>
