@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="ishp@ctrin — Spade Architecture and Systems Craft">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131922" />
+      <stop offset="55%" stop-color="#0f141c" />
+      <stop offset="100%" stop-color="#0c1118" />
+    </linearGradient>
+    <radialGradient id="spadeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e2b96f" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#6aa6f8" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0c1118" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="spadeFill" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#273347" />
+      <stop offset="55%" stop-color="#17202e" />
+      <stop offset="100%" stop-color="#101620" />
+    </linearGradient>
+    <linearGradient id="goldStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3d69b" />
+      <stop offset="50%" stop-color="#e2b96f" />
+      <stop offset="100%" stop-color="#b88a3e" />
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e2a3c" stroke-width="0.7" opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Hiragino Sans', 'Noto Sans JP', sans-serif; }
+    .mono { font-family: 'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace; }
+    .serif { font-family: Georgia, 'Times New Roman', 'Hiragino Mincho ProN', serif; }
+    .orbit { stroke-dasharray: 4 7; animation: dashMove 26s linear infinite; }
+    .pulse { animation: pulseDot 3.2s ease-in-out infinite; }
+    .aura { animation: breathe 5.5s ease-in-out infinite; }
+    @keyframes dashMove { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -110; } }
+    @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes breathe { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.6; } }
+    @media (prefers-reduced-motion: reduce) {
+      .orbit, .pulse, .aura { animation: none; }
+    }
+  </style>
+
+  <!-- Card base and blueprint grid -->
+  <rect x="1" y="1" width="958" height="278" rx="16" fill="url(#bg)" stroke="#283548" stroke-width="1.2" />
+  <rect x="12" y="12" width="936" height="256" rx="11" fill="url(#grid)" stroke="#212d3f" stroke-width="1" />
+
+  <!-- Ambient glow behind Spade emblem -->
+  <circle cx="785" cy="140" r="120" fill="url(#spadeGlow)" class="aura" />
+
+  <!-- Playing card corner index (top-left) -->
+  <g transform="translate(30, 34)" fill="#e2b96f" opacity="0.85">
+    <text x="0" y="0" text-anchor="middle" class="serif" font-size="14" font-weight="700">A</text>
+    <path d="M 0,4 C 1,7 5,9.5 5,12.5 C 5,14.5 3.3,15.4 1.6,14.9 C 0.9,14.7 0.4,14.2 0.3,13.7 C 0.4,15 1,16.1 2.1,16.7 L -2.1,16.7 C -1,16.1 -0.4,15 -0.3,13.7 C -0.4,14.2 -0.9,14.7 -1.6,14.9 C -3.3,15.4 -5,14.5 -5,12.5 C -5,9.5 -1,7 0,4 Z" />
+  </g>
+
+  <!-- Playing card corner index (bottom-right, rotated 180 deg) -->
+  <g transform="translate(930, 246) rotate(180)" fill="#e2b96f" opacity="0.85">
+    <text x="0" y="0" text-anchor="middle" class="serif" font-size="14" font-weight="700">A</text>
+    <path d="M 0,4 C 1,7 5,9.5 5,12.5 C 5,14.5 3.3,15.4 1.6,14.9 C 0.9,14.7 0.4,14.2 0.3,13.7 C 0.4,15 1,16.1 2.1,16.7 L -2.1,16.7 C -1,16.1 -0.4,15 -0.3,13.7 C -0.4,14.2 -0.9,14.7 -1.6,14.9 C -3.3,15.4 -5,14.5 -5,12.5 C -5,9.5 -1,7 0,4 Z" />
+  </g>
+
+  <!-- Left typography block -->
+  <g transform="translate(64, 0)">
+    <circle cx="5" cy="64" r="3.8" fill="#5ec4a8" class="pulse" />
+    <text x="17" y="68" class="mono" font-size="11.5" letter-spacing="1.8" fill="#e2b96f">CHIBA INST. OF TECHNOLOGY · COMPUTER SCIENCE</text>
+
+    <text x="0" y="126" class="sans" font-size="48" font-weight="700" letter-spacing="-0.8" fill="#f0f4f8">ishp<tspan fill="#e2b96f">@</tspan>ctrin</text>
+
+    <text x="0" y="160" class="sans" font-size="16" font-weight="500" fill="#c7d4e4">無駄な型変換を削ぎ落とし、構造の美しさで解く。</text>
+    <text x="0" y="185" class="mono" font-size="11.8" fill="#7c90aa">Canonical IRs · Closed-Form Math · Declarative Craft</text>
+
+    <!-- Bottom trait pills -->
+    <g transform="translate(0, 208)">
+      <rect x="0" y="0" width="152" height="28" rx="14" fill="#17202d" stroke="#2c3a4f" stroke-width="1" />
+      <text x="76" y="18" text-anchor="middle" class="mono" font-size="11" fill="#e2b96f">♠ Spade Architecture</text>
+
+      <rect x="162" y="0" width="140" height="28" rx="14" fill="#17202d" stroke="#2c3a4f" stroke-width="1" />
+      <text x="232" y="18" text-anchor="middle" class="mono" font-size="11" fill="#6aa6f8">⇄ Bidirectional IR</text>
+
+      <rect x="312" y="0" width="128" height="28" rx="14" fill="#17202d" stroke="#2c3a4f" stroke-width="1" />
+      <text x="376" y="18" text-anchor="middle" class="mono" font-size="11" fill="#c7d4e4">∑ Closed-Form</text>
+
+      <rect x="450" y="0" width="118" height="28" rx="14" fill="#17202d" stroke="#2c3a4f" stroke-width="1" />
+      <text x="509" y="18" text-anchor="middle" class="mono" font-size="11" fill="#5ec4a8">◆ Local-First</text>
+    </g>
+  </g>
+
+  <!-- Right sculpted Spade Emblem -->
+  <g transform="translate(785, 140)">
+    <!-- Precision instrument rings -->
+    <circle cx="0" cy="0" r="88" fill="none" stroke="#263448" stroke-width="1" />
+    <circle cx="0" cy="0" r="76" fill="none" stroke="#e2b96f" stroke-width="1.1" opacity="0.55" class="orbit" />
+
+    <!-- Compass ticks -->
+    <line x1="0" y1="-94" x2="0" y2="-84" stroke="#e2b96f" stroke-width="1.2" opacity="0.8" />
+    <line x1="0" y1="84" x2="0" y2="94" stroke="#e2b96f" stroke-width="1.2" opacity="0.8" />
+    <line x1="-94" y1="0" x2="-84" y2="0" stroke="#6aa6f8" stroke-width="1.2" opacity="0.7" />
+    <line x1="84" y1="0" x2="94" y2="0" stroke="#6aa6f8" stroke-width="1.2" opacity="0.7" />
+
+    <!-- Subtle layer labels at north/south -->
+    <text x="0" y="-101" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.6" fill="#7c90aa">TIP · SSOT</text>
+    <text x="0" y="109" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.6" fill="#7c90aa">BASE · GROUND</text>
+
+    <!-- Sculpted Spade silhouette -->
+    <g transform="scale(0.86)">
+      <path d="M 0,-60 C 6,-36 48,-12 48,16 C 48,36 32,46 16,42 C 9,40 4,35 3,30 C 4,44 10,54 20,60 L -20,60 C -10,54 -4,44 -3,30 C -4,35 -9,40 -16,42 C -32,46 -48,36 -48,16 C -48,-12 -6,-36 0,-60 Z" fill="url(#spadeFill)" stroke="url(#goldStroke)" stroke-width="2" stroke-linejoin="round" />
+      <!-- Inner filigree contour -->
+      <path d="M 0,-42 C 4,-25 32,-8 32,12 C 32,25 21,31 10,28 C 4,26 1,21 0,17 C -1,21 -4,26 -10,28 C -21,31 -32,25 -32,12 C -32,-8 -4,-25 0,-42 Z" fill="none" stroke="#e2b96f" stroke-width="0.9" opacity="0.45" />
+      <!-- Center diamond glint -->
+      <polygon points="0,-6 6,2 0,10 -6,2" fill="#e2b96f" opacity="0.88" />
+    </g>
+  </g>
+</svg>
