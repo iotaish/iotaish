@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-label="Spade Architecture 4-Layer Flow: Tip, Wings, Handle, Base">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131922" />
+      <stop offset="100%" stop-color="#0d121a" />
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e2a3c" stroke-width="0.65" opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', 'Hiragino Sans', 'Noto Sans JP', sans-serif; }
+    .mono { font-family: 'SFMono-Regular', ui-monospace, Consolas, 'Liberation Mono', Menlo, monospace; }
+    .flow { stroke-dasharray: 4 4; animation: flowRight 1.8s linear infinite; }
+    @keyframes flowRight { from { stroke-dashoffset: 8; } to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .flow { animation: none; }
+    }
+  </style>
+
+  <!-- Outer container -->
+  <rect x="1" y="1" width="958" height="248" rx="16" fill="url(#bg)" stroke="#283548" stroke-width="1.2" />
+  <rect x="12" y="12" width="936" height="226" rx="11" fill="url(#grid)" stroke="#212d3f" stroke-width="1" />
+
+  <!-- Header -->
+  <text x="34" y="40" class="mono" font-size="12" font-weight="700" letter-spacing="1.6" fill="#e2b96f">♠ SPADE ARCHITECTURE</text>
+  <text x="926" y="40" text-anchor="end" class="sans" font-size="11.5" fill="#899bb4">処理の「幅」を制御し、冗長な型変換を排す 4 層構造</text>
+  <line x1="32" y1="50" x2="928" y2="50" stroke="#223044" stroke-width="1" />
+
+  <!-- Card 1: TIP -->
+  <g transform="translate(32, 62)">
+    <rect x="0" y="0" width="200" height="148" rx="10" fill="#151d29" stroke="#2d3c52" stroke-width="1" />
+    <rect x="0" y="0" width="200" height="3" rx="1.5" fill="#e2b96f" />
+    <text x="16" y="25" class="mono" font-size="10.5" letter-spacing="1.2" fill="#e2b96f">01 · TIP</text>
+    <text x="16" y="48" class="sans" font-size="15.5" font-weight="700" fill="#f0f4f8">切っ先：入力</text>
+    <text x="16" y="72" class="sans" font-size="11.5" fill="#b4c3d6">事実と接続の最小定義</text>
+    <text x="16" y="90" class="sans" font-size="11.5" fill="#899bb4">SSOT で入口を細く保つ</text>
+    <!-- Width metaphor bar: narrow tip -->
+    <rect x="16" y="108" width="168" height="4" rx="2" fill="#202b3c" />
+    <rect x="82" y="108" width="36" height="4" rx="2" fill="#e2b96f" />
+    <text x="100" y="133" text-anchor="middle" class="mono" font-size="10.5" fill="#7c90aa">Facts · Schema · Rules</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="236" y1="136" x2="255" y2="136" stroke="#e2b96f" stroke-width="1.6" class="flow" />
+  <polygon points="255,132 262,136 255,140" fill="#e2b96f" />
+
+  <!-- Card 2: WINGS -->
+  <g transform="translate(264, 62)">
+    <rect x="0" y="0" width="200" height="148" rx="10" fill="#151d29" stroke="#2d3c52" stroke-width="1" />
+    <rect x="0" y="0" width="200" height="3" rx="1.5" fill="#6aa6f8" />
+    <text x="16" y="25" class="mono" font-size="10.5" letter-spacing="1.2" fill="#6aa6f8">02 · WINGS</text>
+    <text x="16" y="48" class="sans" font-size="15.5" font-weight="700" fill="#f0f4f8">翼：正規空間</text>
+    <text x="16" y="72" class="sans" font-size="11.5" fill="#b4c3d6">関係・グラフ・共通 IR</text>
+    <text x="16" y="90" class="sans" font-size="11.5" fill="#899bb4">無関心な属性を透過させる</text>
+    <!-- Width metaphor bar: wide wings -->
+    <rect x="16" y="108" width="168" height="4" rx="2" fill="#202b3c" />
+    <rect x="24" y="108" width="152" height="4" rx="2" fill="#6aa6f8" />
+    <text x="100" y="133" text-anchor="middle" class="mono" font-size="10.5" fill="#7c90aa">ProjectIR · SQLite · AST</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="468" y1="136" x2="487" y2="136" stroke="#6aa6f8" stroke-width="1.6" class="flow" />
+  <polygon points="487,132 494,136 487,140" fill="#6aa6f8" />
+
+  <!-- Card 3: HANDLE -->
+  <g transform="translate(496, 62)">
+    <rect x="0" y="0" width="200" height="148" rx="10" fill="#151d29" stroke="#2d3c52" stroke-width="1" />
+    <rect x="0" y="0" width="200" height="3" rx="1.5" fill="#5ec4a8" />
+    <text x="16" y="25" class="mono" font-size="10.5" letter-spacing="1.2" fill="#5ec4a8">03 · HANDLE</text>
+    <text x="16" y="48" class="sans" font-size="15.5" font-weight="700" fill="#f0f4f8">柄：宣言的集約</text>
+    <text x="16" y="72" class="sans" font-size="11.5" fill="#b4c3d6">静的契約で判断を導く</text>
+    <text x="16" y="90" class="sans" font-size="11.5" fill="#899bb4">受け手に集計を漏らさない</text>
+    <!-- Width metaphor bar: narrow handle -->
+    <rect x="16" y="108" width="168" height="4" rx="2" fill="#202b3c" />
+    <rect x="76" y="108" width="48" height="4" rx="2" fill="#5ec4a8" />
+    <text x="100" y="133" text-anchor="middle" class="mono" font-size="10.5" fill="#7c90aa">Malloy · DAX · CSS</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="700" y1="136" x2="719" y2="136" stroke="#5ec4a8" stroke-width="1.6" class="flow" />
+  <polygon points="719,132 726,136 719,140" fill="#5ec4a8" />
+
+  <!-- Card 4: BASE -->
+  <g transform="translate(728, 62)">
+    <rect x="0" y="0" width="200" height="148" rx="10" fill="#151d29" stroke="#2d3c52" stroke-width="1" />
+    <rect x="0" y="0" width="200" height="3" rx="1.5" fill="#e2b96f" />
+    <text x="16" y="25" class="mono" font-size="10.5" letter-spacing="1.2" fill="#e2b96f">04 · BASE</text>
+    <text x="16" y="48" class="sans" font-size="15.5" font-weight="700" fill="#f0f4f8">裾：接地</text>
+    <text x="16" y="72" class="sans" font-size="11.5" fill="#b4c3d6">利用可能な形へ射影</text>
+    <text x="16" y="90" class="sans" font-size="11.5" fill="#899bb4">次のスペードへ接続する</text>
+    <!-- Width metaphor bar: flared base -->
+    <rect x="16" y="108" width="168" height="4" rx="2" fill="#202b3c" />
+    <rect x="46" y="108" width="108" height="4" rx="2" fill="#e2b96f" />
+    <text x="100" y="133" text-anchor="middle" class="mono" font-size="10.5" fill="#7c90aa">UI · PDF · CLI · Next ♠</text>
+  </g>
+
+  <!-- Footer caption -->
+  <text x="480" y="229" text-anchor="middle" class="sans" font-size="11" fill="#7c90aa">送り手の裾が定めた出力契約が、次のスペードの切っ先になる — 「スペードの重なり」</text>
+</svg>
