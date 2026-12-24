@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="ishp@ctrin — Spade Architecture &amp; Systems Craft" src="./assets/hero-dark.svg" width="100%" />
+    <img alt="ishp@ctrin — CS Student &amp; Software Craft" src="./assets/hero-dark.svg" width="100%" />
   </picture>
 
   <br /><br />
@@ -20,12 +20,8 @@
   </p>
 
   <p>
-    <i>「同じ属性を何段もの型へ詰め替えるのではなく、構造そのものを美しく組む。」</i>
-  </p>
-
-  <p>
-    千葉工業大学 情報工学科（CS）で学びながら、<b>共通中間表現（IR）の双方向トランスパイラ</b>、<b>厳密な閉形式の数理モデル</b>、<b>ブラウザ・ローカル完結のレンダラ／解析ツール</b>をつくっています。<br />
-    外部サーバーや過剰な抽象化に頼らず、手元で気持ちよく動き、壊れにくい道具を設計するのが好きです。
+    千葉工業大学 情報工学科（CS）で学びながら、<b>「あったら気持ちいい」「仕組みから自分で解いてみたい」</b>と思ったものを形にしています。<br />
+    データ基盤の双方向トランスパイラから、ブラウザだけで動く Keynote レンダラ、運指を科学するタイピング解析アプリ、閉形式の数理プロトコルまで、ジャンルをまたいで手を動かすのが好きです。
   </p>
 </div>
 
@@ -39,7 +35,7 @@
       <h3>🗿 <a href="https://github.com/iotaish/rosettabular">rosettabular</a></h3>
       <p><sub><b>Bidirectional Tabular Transpiler · PyPI</b></sub></p>
       <p>
-        Excel / Power BI（<code>PBIP</code>・<code>.pbit</code>・<code>.pbix</code>・<code>.xlsx</code>）と実行可能な <code>uv</code> Python プロジェクト（Parquet・Polars・Malloy / DuckDB）を、直接変換せず共通 IR（<code>ProjectIR</code>）経由で丸ごと往復させる CLI &amp; ライブラリ。
+        Excel / Power BI（<code>PBIP</code>・<code>.pbit</code>・<code>.pbix</code>・<code>.xlsx</code>）と実行可能な <code>uv</code> Python プロジェクト（Parquet・Polars・Malloy / DuckDB）の世界を、共通 IR（<code>ProjectIR</code>）経由で丸ごと行き来する双方向トランスパイラ。
       </p>
       <p>
         ETL（M ⇔ Polars）・セマンティック（DAX / TMDL ⇔ Malloy）・Excel 構造化数式の安全サブセットを定義し、未対応構文を黙って誤訳せず位置情報つき <code>Diagnostic</code> と <code>audit</code> で可視化します。
@@ -50,7 +46,7 @@
       <h3>⌨️ <a href="https://github.com/iotaish/typing-summary">typing-summary</a></h3>
       <p><sub><b>Biomechanical Typing Lab · Web / Tauri / MCP</b></sub></p>
       <p>
-        QWERTY を前提とせずカスタム配列の運指ボトルネック（IKI・ダイグラフ・同一指連続・ローマ字複数綴り）を実測分析し、弱点特訓ドリルへ直結させるローカル完結型タイピング解析アプリ。
+        気持ちよく打ちながら運指のボトルネック（IKI・ダイグラフ・同一指連続・ローマ字複数綴り）を暴き、弱点特訓ドリルへ直結させる配列非依存のローカルタイピング解析ラボ。
       </p>
       <p>
         SQLite（WAL）＋ Malloy / DuckDB リアルタイム集計、<code>READ_ONLY</code> ガードレールつき stdio MCP サーバー、Ollama / LM Studio 連携の自然言語分析エージェント（回帰評価スイート完備）まで統合しています。
@@ -63,10 +59,10 @@
       <h3>📄 <a href="https://github.com/iotaish/key2pdf">key2pdf</a></h3>
       <p><sub><b>Zero-Server Keynote → PDF Renderer</b></sub></p>
       <p>
-        外部サーバーも macOS / Keynote.app も WebAssembly も使わず、ブラウザと純 JavaScript だけで Apple Keynote（<code>.key</code> / <code>.iwa</code>）をマルチページ PDF 1.4 へ描き出すレンダラ。
+        外部サーバーも macOS / Keynote.app も WebAssembly もなし。ブラウザと純 JavaScript だけで Apple Keynote（<code>.key</code> / <code>.iwa</code>）をマルチページ PDF 1.4 へ描き出すレンダラ。
       </p>
       <p>
-        <code>QuickLook/Preview.pdf</code> の高速抽出に加え、内蔵プレビューのない近年の <code>.key</code> も <code>.iwa</code> のグループ・接続線・ベジェ図形・文字装飾・表セルまで解析し、Keynote 純正 PDF との差分回帰検収で精度を磨いています。
+        <code>QuickLook/Preview.pdf</code> の高速抽出に加え、内蔵プレビューのない近年の <code>.key</code> も <code>.iwa</code> のグループ・接続線・ベジェ図形・文字装飾・表セルまで自前解析し、Keynote 純正 PDF との差分回帰検収で精度を磨いています。
       </p>
       <p><code>JavaScript</code> <code>Deno</code> <code>Canvas</code> <code>PDF 1.4</code> <code>Playwright</code></p>
     </td>
@@ -74,7 +70,7 @@
       <h3>⚖️ <a href="https://github.com/iotaish/dynaflux">dynaflux</a></h3>
       <p><sub><b>Autonomous Verifiable Thermostatic Currency</b></sub></p>
       <p>
-        2 つの時間スケールの指数減衰状態（<code>late</code> / <code>early</code>）により、通貨発行量と移転税率を自律制御する <i>O</i>(1) サーモスタット暗号資産プロトコル。
+        2 つの時間スケールの指数減衰状態（<code>late</code> / <code>early</code>）だけで通貨発行量と移転税率を自律調整する <i>O</i>(1) サーモスタット暗号資産プロトコル。
       </p>
       <p>
         区間縮小つきパデ有理関数近似と微分方程式の厳密積分による<b>完全な分割不変性</b>、および <code>stateHash</code> 監査チェーンを備え、Ethereum Sepolia と Cloudflare Workers（Discord Bot）を直結してサーバーレス稼働します。
@@ -92,7 +88,7 @@
       <h3>🧩 <a href="https://github.com/iotaish/manaba-extension">manaba-extension</a></h3>
       <p><sub><b>Cross-Browser Extension · Chrome / Edge / Firefox</b></sub></p>
       <p>
-        千葉工業大学 manaba（<code>*.manaba.jp</code>）の小さなストレスを解消する拡張機能。提出ファイルのアップロード前後リネーム、<code>key2pdf</code> 統合による <code>.key</code> のブラウザ内事前 <code>.pdf</code> 変換＆即プレビュー、複数資料の同時ウィンドウ表示をサーバー不要で実現します（任意の Deno ローカル変換併用可）。
+        千葉工業大学 manaba（<code>*.manaba.jp</code>）の日々の小さなストレスを解消する拡張機能。提出ファイルのアップロード前後リネーム、<code>key2pdf</code> 統合による <code>.key</code> のブラウザ内事前 <code>.pdf</code> 変換＆即プレビュー、複数資料の同時ウィンドウ表示をサーバー不要で実現します（任意の Deno ローカル変換併用可）。
       </p>
       <p><code>JavaScript</code> <code>Deno</code> <code>WebExtensions</code> <code>key2pdf</code></p>
     </td>
@@ -100,7 +96,7 @@
       <h3>📦 <a href="https://github.com/iotaish/zipdir">zipdir</a></h3>
       <p><sub><b>Declarative Directory Packaging CLI</b></sub></p>
       <p>
-        <code>.gitignore</code> 風の <code>.zipignore</code> により、<code>.git/</code> や LaTeX 中間生成物を一括除外しつつ必要な成果物（<code>out/report.pdf</code> 等）だけを救出・再配置・リネームして ZIP 化する Python 製 CLI。4 階層カスケードの優先度解決と <code>--explain</code> 診断を備えます。
+        <code>.gitignore</code> 風の <code>.zipignore</code> だけで <code>.git/</code> や LaTeX 中間生成物を掃き出しつつ、必要な成果物（<code>out/report.pdf</code> 等）だけを救出・再配置・リネームして ZIP 化する Python 製 CLI。4 階層カスケードの優先度解決と <code>--explain</code> 診断を備えます。
       </p>
       <p><code>Python</code> <code>uv</code> <code>CLI</code></p>
     </td>
@@ -127,21 +123,6 @@
 
 ---
 
-## ♠️ Design Philosophy
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/spade-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/spade-light.svg" />
-    <img alt="Spade Architecture — Tip, Wings, Handle, Base" src="./assets/spade-dark.svg" width="100%" />
-  </picture>
-</div>
-
-> [!NOTE]
-> **3本柱の仕様書体系（3-Pillar Specifications）** — コードの書き写しを排し、課題の再帰的分解ツリー（`breakdown/`）、実装・思考・ドメインの衛生規律（`hygiene/`）、運用手順（`procedures/`）によって **Why & Intent** を単一情報源（SSOT）として維持します。
-
----
-
 ## 🧰 Craft & Toolbox
 
 | 領域 | よく使う道具 | 活躍している場所 |
@@ -151,12 +132,20 @@
 | ⚙️ **Systems & Logic** | Python, C, Shell, MCP (stdio) | [`rosettabular`][repo-rosettabular], [`zipdir`][repo-zipdir], [`karabiner-json-generator`][repo-karabiner] |
 | ⛓️ **Smart Contract** | Solidity, Ethereum (EVM) | [`dynaflux`][repo-dynaflux] |
 | 🛡️ **Quality & Governance** | uv, Ruff, Pyright, mypy, pytest, Playwright, GitHub Rulesets, SSH Signing | 静的解析・差分回帰検収・PyPI / Release 運用 |
-| 📐 **Writing & Specs** | LaTeX, Markdown (`markdownlint`) | 学術レポート・3本柱仕様書体系 |
+| 📐 **Writing & Specs** | LaTeX, Markdown (`markdownlint`) | 学術レポート・ドキュメント整備 |
+
+<details>
+<summary>♠️ 設計メモ — 普段意識していること</summary>
+
+- **スペードアーキテクチャ**: 最小の入力定義から正規空間・宣言的集約（Malloy / DAX / CSS 等）を経て出力へ接地させ、冗長な中間変換を増やさない設計アプローチ。
+- **3 本柱の仕様書体系**: `breakdown/`・`hygiene/`・`procedures/` でコードの書き写しを排し、意図（Why &amp; Intent）を単一情報源として保つドキュメント運用。
+
+</details>
 
 <br />
 
 <div align="center">
-  <sub>♠ Crafted with clarity, canonical IRs, and zero unnecessary conversions — <b>ishp@ctrin</b> ♠</sub>
+  <sub>Built with curiosity &amp; craft — <b>ishp@ctrin</b> ♠</sub>
 </div>
 
 [repo-rosettabular]: https://github.com/iotaish/rosettabular
