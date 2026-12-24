@@ -29,6 +29,8 @@
 
 ## ✦ Featured Craft
 
+共通 IR トランスパイラ・タイピング解析・Pure JS レンダラ・閉形式の数理プロトコルなど、現在もっとも力を入れている主力プロジェクトです。
+
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
@@ -82,6 +84,8 @@
 
 ## ✦ Tools, Extensions & Community
 
+大学生活や日々の開発環境で感じる小さな不便を解消する拡張機能・CLI ツールと、学科コミュニティの基盤運用です。
+
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
@@ -125,7 +129,7 @@
 
 ## 🧰 Craft & Toolbox
 
-| 領域 | よく使う道具 | 活躍している場所 |
+| 領域 | よく使う技術・ツール | 主な用途・プロジェクト |
 |---|---|---|
 | 📊 **Data & Analytics** | Polars, DuckDB, Malloy, SQLite, Parquet, Power Query M, DAX / TMDL | [`rosettabular`][repo-rosettabular], [`typing-summary`][repo-typing-summary] |
 | 🌐 **Web, Client & Edge** | TypeScript, Vanilla JS, Bun, Deno, Tauri, Cloudflare Workers, WebExtensions | [`key2pdf`][repo-key2pdf], [`manaba-extension`][repo-manaba-extension], [`typing-summary`][repo-typing-summary] |
@@ -137,8 +141,12 @@
 <details>
 <summary>♠️ 設計メモ — 普段意識していること</summary>
 
-- **スペードアーキテクチャ**: 最小の入力定義から正規空間・宣言的集約（Malloy / DAX / CSS 等）を経て出力へ接地させ、冗長な中間変換を増やさない設計アプローチ。
-- **3 本柱の仕様書体系**: `breakdown/`・`hygiene/`・`procedures/` でコードの書き写しを排し、意図（Why &amp; Intent）を単一情報源として保つドキュメント運用。
+- **スペードアーキテクチャ**: 処理の冗長性を「幅」として捉え、不要な型の詰め替えを避ける 4 層設計。
+   - **切っ先（入力）**: 事実と接続だけを最小定義し、SSOT で入口を細く保つ。
+   - **翼（正規空間）**: スペードで最も大きく膨らむ中核層。入力を関係演算やグラフ探索ができる表現（共通 IR・DB 等）へ持ち上げ、各処理が関心のある属性だけを扱い無関心な属性は透過させる。
+   - **柄（宣言的集約）**: Malloy・DAX・CSS などの静的契約で必要な判断を導き、受け手へ命令的な集計を漏らさない。
+   - **裾（接地）**: 結果を UI・PDF・次のスペードの切っ先など利用可能な形へ射影する。
+- **3 本柱の仕様書体系**: `breakdown/`・`hygiene/`・`procedures/` でコードの書き写しを排し、意図（Why &amp; Intent）を単一情報源（SSOT）として保つドキュメント運用。
 
 </details>
 
